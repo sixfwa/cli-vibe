@@ -1,0 +1,26 @@
+# dependencies & build output (any depth: root, template/)
+node_modules/
+dist/
+.wrangler/
+.vercel/
+routeTree.gen.ts
+
+# generated apps (source of truth is local-only; recreate with vibe/swarm)
+apps/
+apps/
+
+# local data: deploy-timing DB + swarm agent logs
+.vibe/
+
+# internal write-ups & findings (not for the public repo)
+notes/
+
+# credentials & env (but keep the template)
+.env*
+!.env.example
+
+# generated at setup time (namespace comes from config)
+dispatcher/wrangler.jsonc
+
+# os / editor noise
+.DS_Store

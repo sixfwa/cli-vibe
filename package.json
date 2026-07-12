@@ -1,0 +1,28 @@
+{
+  "name": "cli-vibe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vibe-coding CLI: generate TanStack Start apps in a Vercel Sandbox, deploy to Cloudflare Workers for Platforms",
+  "type": "module",
+  "bin": {
+    "vibe": "./bin/vibe.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "vibe": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.11.0",
+    "@vercel/sandbox": "^1.0.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^4.109.0"
+  }
+}
